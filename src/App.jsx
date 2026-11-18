@@ -241,7 +241,7 @@ export function App() {
           {menuOpen ? <FiX /> : <FiMenu />}
         </button>
       </header>
-      <p className="portfolio-notice shell">Independent non-commercial portfolio demo by Anton Yarmilko. Not a commercial agency; design imagery is illustrative.</p>
+      <p className="portfolio-notice shell">Independent non-commercial portfolio demo. Not a commercial agency; design imagery is illustrative.</p>
       <div id="mobile-menu" className="mobile-menu shell" hidden={!menuOpen}>
         <Nav onNavigate={closeMenu} onInfo={setInfo} />
         <Talk onClick={closeMenu} />
@@ -396,10 +396,10 @@ export function App() {
               <a href="#home" aria-label="NEXUS home">
                 <Art name="logo" className="footer-logo" alt="NEXUS." />
               </a>
-              <p className="address">Anton Yarmilko · Independent portfolio</p>
+              <p className="address">Independent portfolio</p>
               <div className="contact-details">
-                <a className="email" href="mailto:taboopip@gmail.com">
-                  Email: taboopip@gmail.com
+                <a className="email" href="mailto:hello@example.com">
+                  Email: hello@example.com
                 </a>
               </div>
             </div>

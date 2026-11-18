@@ -38,7 +38,7 @@ test('submits normalized contact data to the configured inbox', async () => {
   );
 
   assert.equal(result.success, 'true');
-  assert.equal(sent.url, 'https://formsubmit.co/ajax/taboopip@gmail.com');
+  assert.equal(sent.url, 'https://formsubmit.co/ajax/hello@example.com');
   assert.equal(sent.payload.name, 'Anton');
   assert.equal(sent.payload._replyto, 'anton@example.com');
   assert.equal(sent.payload._honey, '');

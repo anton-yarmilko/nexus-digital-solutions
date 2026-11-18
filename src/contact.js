@@ -11,7 +11,7 @@ export function validateContact(values) {
 }
 
 export async function submitContact(values, signal, transport = fetch) {
-  const response = await transport("https://formsubmit.co/ajax/taboopip@gmail.com", {
+  const response = await transport("https://formsubmit.co/ajax/hello@example.com", {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify({
@@ -30,7 +30,7 @@ export async function submitContact(values, signal, transport = fetch) {
   const providerRejected = data.success === false || data.success === "false";
   if (providerRejected && /activat/i.test(data.message || "")) {
     throw new Error(
-      "Contact delivery is awaiting one-time activation. Email us at taboopip@gmail.com.",
+      "Contact delivery is awaiting one-time activation. Email us at hello@example.com.",
     );
   }
   if (!response.ok || providerRejected || !data.success) {
